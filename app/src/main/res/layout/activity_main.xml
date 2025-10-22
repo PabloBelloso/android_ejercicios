@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+
+    <!-- ====================== -->
+    <!-- 🧾 CAMPO: NOMBRE -->
+    <!-- ====================== -->
+    <!-- ====================== -->
+    <!-- 🧾 CAMPO: NOMBRE -->
+    <!-- ====================== -->
+    <EditText
+        android:id="@+id/etNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre"
+        android:inputType="textPersonName" />
+
+    <!-- ====================== -->
+    <!-- 🧾 CAMPO: APELLIDOS -->
+    <!-- ====================== -->
+    <EditText
+        android:id="@+id/etApellidos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Apellidos"
+        android:inputType="textPersonName" />
+
+
+    <!-- ====================== -->
+    <!-- 🔢 SELECTOR DE EDAD -->
+    <!-- ====================== -->
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Selecciona edad (14-18):"
+android:textStyle="bold"
+android:paddingTop="8dp"
+android:paddingBottom="4dp"/>
+
+
+
+<NumberPicker
+android:id="@+id/pickerEdad"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_gravity="center"
+    android:wrapSelectorWheel="true" />
+
+    <!-- ====================== -->
+    <!-- ⚽ SPINNER: POSICIÓN -->
+    <!-- ====================== -->
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Posición:"
+android:textStyle="bold"
+android:paddingTop="8dp"
+android:paddingBottom="4dp"/>
+
+<Spinner
+android:id="@+id/spPosicion"
+android:layout_width="match_parent"
+android:layout_height="wrap_content" />
+
+    <!-- ====================== -->
+    <!-- ✅ CHECKBOX: SEGURO MÉDICO -->
+    <!-- ====================== -->
+<CheckBox
+android:id="@+id/cbSeguro"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="¿Paga seguro médico?" />
+
+    <!-- ====================== -->
+    <!-- 🔘 BOTÓN: ENVIAR -->
+    <!-- ====================== -->
+<Button
+android:id="@+id/btnEnviar"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Enviar"
+android:textAllCaps="false"
+    android:layout_marginTop="12dp" />
+
+    <!-- ====================== -->
+    <!-- 🧾 TEXTO DE RESULTADO -->
+    <!-- ====================== -->
+<TextView
+android:id="@+id/tvResumen"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text=""
+    android:textSize="16sp"
+    android:paddingTop="16dp"
+    android:textStyle="italic" />
+
+    </LinearLayout>
+
